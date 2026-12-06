@@ -7,6 +7,28 @@
     <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
     {% seo title=false %}
     {% feed_meta %}
+    {% if page.url == "/" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "S K Swaminathan",
+      "alternateName": "Sathya",
+      "url": "{{ '/' | absolute_url }}",
+      "image": "{{ '/data/Me.png' | absolute_url }}",
+      "affiliation": [
+        { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Kharagpur" },
+        { "@type": "CollegeOrUniversity", "name": "National University of Singapore" }
+      ],
+      "knowsAbout": ["Reinforcement learning", "Robot learning", "Representation learning"],
+      "sameAs": [
+        "https://www.linkedin.com/in/swaminathan-s-k-718679258/",
+        "https://github.com/SwaminathanSK",
+        "https://scholar.google.com/citations?user=VMp51i0AAAAJ"
+      ]
+    }
+    </script>
+    {% endif %}
     <link rel="icon" href="{{ '/assets/favicon/favicon.ico' | relative_url }}?v={{ site.time | date: '%s' }}" type="image/x-icon">
     <link rel="apple-touch-icon" href="{{ '/assets/favicon/apple-touch-icon.png' | relative_url }}?v={{ site.time | date: '%s' }}">
     <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
