@@ -1,0 +1,34 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }} ({{ site.author }})
+
+> {{ site.description | strip_newlines }}
+
+## Pages
+- [About]({{ '/' | absolute_url }}): bio, contact links, and a summary of research.
+- [Research]({{ '/research/' | absolute_url }}): publications, on-going work, and projects.
+- [Personal Blog]({{ '/blog/' | absolute_url }}): personal opinion pieces.
+- [Blog feed (Atom)]({{ '/blog/feed.xml' | absolute_url }})
+
+## Publications
+{% for p in site.data.publications %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.authors | join: ", " }}. {{ p.venue | strip_html | replace: "&nbsp;", " " | strip_newlines }}. {{ p.description | strip_html | strip_newlines }}
+{% endfor %}
+
+## On-going Work
+{% for p in site.data.ongoing %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description | strip_html | strip_newlines }}
+{% endfor %}
+
+## Projects
+{% for p in site.data.projects %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description | strip_html | strip_newlines }}
+{% endfor %}
+
+## Blog Posts
+{% for post in site.posts %}
+- [{{ post.title }}]({{ post.url | absolute_url }}) ({{ post.date | date: "%Y-%m-%d" }})
+{% endfor %}

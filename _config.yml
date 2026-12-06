@@ -21,6 +21,7 @@ permalink: /blog/:year/:title/
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 feed:
   path: blog/feed.xml
