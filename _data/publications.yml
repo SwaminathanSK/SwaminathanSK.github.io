@@ -13,20 +13,15 @@
   links:
     - { name: pdf, url: "/assets/papers/cpa/cpa-extended-abstract.pdf" }
   description: >-
-    General pretrained controllers can now reliably move legged robots, but solving a new task
-    with them still requires a task reward, a human operator, or a planner. Self-supervised
-    goal-conditioned reinforcement learning, such as contrastive RL (CRL), can learn to reach
-    hard, sparse goals without rewards, yet it has not scaled to realistic legged robots on its
-    own. To unify the two tracks, Contrastive Prior Adaptation (CPA) keeps the pretrained
-    controller frozen, since it already knows how to move the robot, and uses CRL to learn a
-    high-level command policy that chooses the controller's commands, together with a small,
-    bounded residual policy that corrects its joint actions. Because random changes to the
-    commands inconsistently affect how the robot moves, CPA explores in joint space and,
-    following Latent Jacobian Steer, maps each change back to a command through the
-    controller's Jacobian. In simulation and without any task reward or demonstration, CPA
-    adapts a quadruped controller and a humanoid behavioral foundation model to parkour tasks,
-    such as crawling under bars and leaping across gaps, that neither controller solves
-    reliably on its own and that CRL from scratch fails to learn.
+    General pretrained controllers reliably move legged robots, but each new task still needs a
+    task reward, a human operator, or a planner. Contrastive RL (CRL) learns to reach hard,
+    sparse goals without rewards, yet has not scaled to realistic legged robots. To unify the
+    two, Contrastive Prior Adaptation (CPA) keeps the controller frozen and uses CRL to learn a
+    high-level command policy and a small, bounded residual on its joint actions, exploring in
+    joint space and mapping each change back to a command through the controller's Jacobian.
+    Without any task reward, CPA adapts quadruped and humanoid controllers in simulation to
+    parkour tasks, such as crawling under bars and leaping across gaps, that CRL from scratch
+    fails to learn.
 
 - title: "Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers"
   url: https://arxiv.org/abs/2611.27338
