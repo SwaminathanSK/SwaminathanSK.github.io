@@ -13,13 +13,20 @@
   links:
     - { name: pdf, url: "/assets/papers/cpa/cpa-extended-abstract.pdf" }
   description: >-
-    Contrastive Prior Adaptation (CPA) adapts a frozen, general pretrained legged-robot
-    controller to hard, sparse-goal tasks with no task reward, demonstration, or curriculum.
-    It trains a high-level command policy and a small, bounded residual with contrastive RL on
-    hindsight goals, exploring in joint space and mapping that exploration back to commands
-    through the controller's Jacobian. In simulation, it makes a Walk These Ways Go2 crawl
-    under bars (96.2% success) and a BFM-Zero G1 leap across gaps (85.4%), where contrastive
-    RL from scratch fails.
+    General pretrained controllers can now reliably move legged robots, but solving a new task
+    with them still requires a task reward, a human operator, or a planner. Self-supervised
+    goal-conditioned reinforcement learning, such as contrastive RL (CRL), can learn to reach
+    hard, sparse goals without rewards, yet it has not scaled to realistic legged robots on its
+    own. To unify the two tracks, Contrastive Prior Adaptation (CPA) keeps the pretrained
+    controller frozen, since it already knows how to move the robot, and uses CRL to learn a
+    high-level command policy that chooses the controller's commands, together with a small,
+    bounded residual policy that corrects its joint actions. Because random changes to the
+    commands inconsistently affect how the robot moves, CPA explores in joint space and,
+    following Latent Jacobian Steer, maps each change back to a command through the
+    controller's Jacobian. In simulation and without any task reward or demonstration, CPA
+    adapts a quadruped controller and a humanoid behavioral foundation model to parkour tasks,
+    such as crawling under bars and leaping across gaps, that neither controller solves
+    reliably on its own and that CRL from scratch fails to learn.
 
 - title: "Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers"
   url: https://arxiv.org/abs/2611.27338
