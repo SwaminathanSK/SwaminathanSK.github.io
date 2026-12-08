@@ -11,6 +11,11 @@ permissions:
   contents: read
   pages: read
 
+# A newer push replaces an older run that is still waiting, instead of both waiting.
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
 jobs:
   ping:
     runs-on: ubuntu-latest
@@ -25,6 +30,11 @@ jobs:
             read -r status commit < <(gh api "repos/${{ github.repository }}/pages/builds/latest" --jq '.status + " " + .commit')
             echo "attempt $i: $status $commit"
             if [ "$commit" = "${{ github.sha }}" ] && [ "$status" = "built" ]; then exit 0; fi
+            # A newer commit was deployed instead: this commit's changes are live too.
+            if [ "$status" = "built" ] && [ "$commit" != "${{ github.sha }}" ] && \
+               [ "$(gh api "repos/${{ github.repository }}/compare/${{ github.sha }}...$commit" --jq .status 2>/dev/null)" = "ahead" ]; then
+              echo "Superseded by $commit, which is deployed"; exit 0
+            fi
             if [ "$commit" = "${{ github.sha }}" ] && [ "$status" = "errored" ]; then echo "Pages build failed"; exit 1; fi
             sleep 20
           done
