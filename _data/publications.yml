@@ -17,11 +17,10 @@
     task reward, a human operator, or a planner. Contrastive RL (CRL) learns to reach hard,
     sparse goals without rewards, yet has not scaled to realistic legged robots. To unify the
     two, Contrastive Prior Adaptation (CPA) keeps the controller frozen and uses CRL to learn a
-    high-level command policy and a small, bounded residual on its joint actions, exploring in
-    joint space and mapping each change back to a command through the controller's Jacobian.
-    Without any task reward, CPA adapts quadruped and humanoid controllers in simulation to
-    parkour tasks, such as crawling under bars and leaping across gaps, that CRL from scratch
-    fails to learn.
+    high-level command policy and a small residual on its joint actions, exploring through the
+    controller's Jacobian. Without any task reward, CPA adapts quadruped and humanoid controllers
+    in simulation to parkour tasks like crawling under bars and leaping across gaps, which CRL
+    from scratch fails to learn.
 
 - title: "Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers"
   url: https://arxiv.org/abs/2611.27338
