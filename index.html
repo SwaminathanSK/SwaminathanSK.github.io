@@ -38,8 +38,10 @@ layout: default
   <p>
     My broader research goal is essentially creating robust and safe robots with accompanying RL algorithms that can "reason" by themselves. The idea that autonomous vehicles, robots and other agents can co-exist with humanity is something that gives me a lot of motivation. Though, I believe that robots which can do tasks that humans cannot do will be more helpful in the long run!
   </p>
+  <p><strong>Selected publications</strong></p>
   <ul class="compact-list">
-    {% for p in site.data.publications %}
+    {% assign selected_pubs = site.data.publications | where: "selected", true %}
+    {% for p in selected_pubs %}
     <li><a href="{{ p.url }}">{{ p.title }}</a><br>{% for a in p.authors %}{% if a == site.author %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}<br><span class="muted">{{ p.venue }}</span></li>
     {% endfor %}
   </ul>

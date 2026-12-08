@@ -2,10 +2,28 @@
 # Fields:
 #   title, url (title link), image (thumbnail under /data/), authors (list;
 #   your own name is bolded automatically), venue (HTML allowed),
-#   links (list of {name, url}), description (HTML allowed).
+#   links (list of {name, url}), description (HTML allowed),
+#   selected (true = also listed on the home page).
+
+- title: "Reward-Free Adaptation of Pretrained Controllers via Goal-Conditioned Reinforcement Learning"
+  url: /assets/papers/cpa/cpa-extended-abstract.pdf
+  image: /data/cpa.jpg
+  authors: [S K Swaminathan, Jeric Lew, Shivam Sood, Aritra Hazra, Guillaume Adrien Sartoretti]
+  venue: "<em>Extended abstract</em>, 2026"
+  links:
+    - { name: pdf, url: "/assets/papers/cpa/cpa-extended-abstract.pdf" }
+  description: >-
+    Contrastive Prior Adaptation (CPA) adapts a frozen, general pretrained legged-robot
+    controller to hard, sparse-goal tasks with no task reward, demonstration, or curriculum.
+    It trains a high-level command policy and a small, bounded residual with contrastive RL on
+    hindsight goals, exploring in joint space and mapping that exploration back to commands
+    through the controller's Jacobian. In simulation, it makes a Walk These Ways Go2 crawl
+    under bars (96.2% success) and a BFM-Zero G1 leap across gaps (85.4%), where contrastive
+    RL from scratch fails.
 
 - title: "Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers"
   url: https://arxiv.org/abs/2611.27338
+  selected: true
   image: /data/ljs.jpg
   authors: [S K Swaminathan, Shivam Sood, Shreyansh Kansal, Chengyang He, Guillaume Adrien Sartoretti]
   venue: "<em>arXiv preprint</em>, 2026"
@@ -24,6 +42,7 @@
 
 - title: "Direction-Conditioned Policies for Online Goal-Conditioned Reinforcement Learning"
   url: https://arxiv.org/abs/2610.05087
+  selected: true
   image: /data/dcp.png
   authors: [S K Swaminathan, Damiya Gondha, Theyanesh Eswaramoorthy Rajahkrishnan, Aritra Hazra]
   venue: >-
