@@ -9,6 +9,7 @@ Add a Markdown file to `_posts/` named `YYYY-MM-DD-short-title.md`:
 ```markdown
 ---
 title: "My post title"
+section: personal   # or technical: which list it appears under on the Blog page
 description: "One line shown under the title on the blog list (optional)."
 math: true   # optional: renders $inline$ and $$display$$ LaTeX
 ---

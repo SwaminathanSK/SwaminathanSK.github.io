@@ -10,7 +10,7 @@ sitemap: false
 ## Pages
 - [About]({{ '/' | absolute_url }}): bio, contact links, and a summary of research.
 - [Research]({{ '/research/' | absolute_url }}): publications, on-going work, and projects.
-- [Personal Blog]({{ '/blog/' | absolute_url }}): personal opinion pieces.
+- [Blog]({{ '/blog/' | absolute_url }}): personal and technical posts.
 - [Blog feed (Atom)]({{ '/blog/feed.xml' | absolute_url }})
 
 ## Publications

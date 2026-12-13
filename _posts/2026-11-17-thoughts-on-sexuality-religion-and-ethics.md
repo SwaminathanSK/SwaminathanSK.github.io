@@ -1,4 +1,5 @@
 ---
+section: personal
 title: "Thoughts on Sexuality, Religion and Ethics"
 ---
 

@@ -1,28 +1,27 @@
 ---
 layout: default
-title: Personal Blog
+title: Blog
 description: Posts by Sathya (S K Swaminathan).
 ---
 <section>
-  <h2>Personal Blog</h2>
+  <h2>Blog</h2>
   {% include blog-note.html %}
-  {% if site.posts.size == 0 %}
-    <p class="muted">Nothing here yet.</p>
+
+  {% comment %} A post is Technical if its front matter has `section: technical`; otherwise Personal. {% endcomment %}
+  {% assign personal_posts = site.posts | where_exp: "p", "p.section != 'technical'" %}
+  {% assign technical_posts = site.posts | where_exp: "p", "p.section == 'technical'" %}
+
+  <h3 class="blog-section">Personal</h3>
+  {% if personal_posts.size == 0 %}
+    <p class="muted">Coming soon.</p>
   {% else %}
-    {% for post in site.posts %}
-      {% assign year = post.date | date: "%Y" %}
-      {% if year != current_year %}
-        {% unless forloop.first %}</ul>{% endunless %}
-        <h3 class="year">{{ year }}</h3>
-        <ul class="post-list">
-        {% assign current_year = year %}
-      {% endif %}
-      <li>
-        <span class="muted">{{ post.date | date: "%-d %b" }}</span>
-        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        {% if post.description %}<br><span class="post-desc">{{ post.description }}</span>{% endif %}
-      </li>
-      {% if forloop.last %}</ul>{% endif %}
-    {% endfor %}
+    {% include post-list.html posts=personal_posts %}
+  {% endif %}
+
+  <h3 class="blog-section">Technical</h3>
+  {% if technical_posts.size == 0 %}
+    <p class="muted">Coming soon.</p>
+  {% else %}
+    {% include post-list.html posts=technical_posts %}
   {% endif %}
 </section>

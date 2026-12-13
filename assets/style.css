@@ -90,7 +90,12 @@ h2 {
   font-size: 22px;
 }
 
-h3.year {
+h3.blog-section {
+  margin: 28px 0 4px;
+  font-size: 19px;
+}
+
+.year {
   margin: 20px 0 6px;
   font-weight: normal;
   font-size: 17px;
