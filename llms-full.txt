@@ -1,0 +1,57 @@
+---
+layout: null
+permalink: /llms-full.txt
+sitemap: false
+---
+# {{ site.title }} ({{ site.author }}) — full text
+
+> {{ site.description | strip_newlines }}
+> Short index: {{ '/llms.txt' | absolute_url }}
+
+{% assign home = site.pages | where: "url", "/" | first %}
+## About ({{ '/' | absolute_url }})
+
+{{ home.content | strip_html | replace: "&nbsp;", " " | replace: "&rarr;", "->" | normalize_whitespace }}
+
+## Publications
+
+{% for p in site.data.publications %}
+### {{ p.title }}
+- Link: {{ p.url | absolute_url }}
+- Authors: {{ p.authors | join: ", " }}
+- Venue: {{ p.venue | strip_html | replace: "&nbsp;", " " | normalize_whitespace }}
+{% for l in p.links %}- {{ l.name }}: {{ l.url | absolute_url }}
+{% endfor %}
+{{ p.description | strip_html | replace: "&alpha;", "α" | replace: "&mdash;", "—" | normalize_whitespace }}
+{% endfor %}
+
+## On-going Work
+
+{% for p in site.data.ongoing %}
+### {{ p.title }}
+- Link: {{ p.url | absolute_url }}
+- {{ p.venue | strip_html | normalize_whitespace }}
+
+{{ p.description | strip_html | normalize_whitespace }}
+{% endfor %}
+
+## Projects
+
+{% for p in site.data.projects %}
+### {{ p.title }}
+- Link: {{ p.url | absolute_url }}
+- {{ p.venue | strip_html | normalize_whitespace }}{% if p.award %} ({{ p.award | strip_html | replace: "&mdash;", "—" }}){% endif %}
+
+{{ p.description | strip_html | normalize_whitespace }}
+{% endfor %}
+
+## Blog posts
+
+{% for post in site.posts %}
+### {{ post.title }}
+- URL: {{ post.url | absolute_url }}
+- Date: {{ post.date | date: "%Y-%m-%d" }}
+- Section: {% if post.section == 'technical' %}Technical{% else %}Personal{% endif %}
+
+{{ post.content | strip_html }}
+{% endfor %}

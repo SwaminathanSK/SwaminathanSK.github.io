@@ -12,6 +12,7 @@ sitemap: false
 - [Research]({{ '/research/' | absolute_url }}): publications, on-going work, and projects.
 - [Blog]({{ '/blog/' | absolute_url }}): personal and technical posts.
 - [Blog feed (Atom)]({{ '/blog/feed.xml' | absolute_url }})
+- [Full text of this site]({{ '/llms-full.txt' | absolute_url }}): bio, papers, projects and every blog post in plain text.
 
 ## Publications
 {% for p in site.data.publications %}

@@ -3,24 +3,28 @@ layout: default
 title: Blog
 description: Posts by Sathya (S K Swaminathan).
 ---
+{% comment %} A post is Technical if its front matter has `section: technical`; otherwise Personal. {% endcomment %}
+{% assign personal_posts = site.posts | where_exp: "p", "p.section != 'technical'" %}
+{% assign technical_posts = site.posts | where_exp: "p", "p.section == 'technical'" %}
+
 <section>
   <h2>Blog</h2>
   {% include blog-note.html %}
+</section>
 
-  {% comment %} A post is Technical if its front matter has `section: technical`; otherwise Personal. {% endcomment %}
-  {% assign personal_posts = site.posts | where_exp: "p", "p.section != 'technical'" %}
-  {% assign technical_posts = site.posts | where_exp: "p", "p.section == 'technical'" %}
-
-  <h3 class="blog-section">Personal</h3>
+<section>
+  <h2>Personal</h2>
   {% if personal_posts.size == 0 %}
-    <p class="muted">Coming soon.</p>
+    <p class="coming-soon">Coming soon.</p>
   {% else %}
     {% include post-list.html posts=personal_posts %}
   {% endif %}
+</section>
 
-  <h3 class="blog-section">Technical</h3>
+<section>
+  <h2>Technical</h2>
   {% if technical_posts.size == 0 %}
-    <p class="muted">Coming soon.</p>
+    <p class="coming-soon">Coming soon.</p>
   {% else %}
     {% include post-list.html posts=technical_posts %}
   {% endif %}
