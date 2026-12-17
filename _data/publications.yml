@@ -52,7 +52,8 @@
   links:
     - { name: arXiv, url: "https://arxiv.org/abs/2610.05087" }
     - { name: pdf, url: "https://arxiv.org/pdf/2610.05087" }
-    - { name: OpenReview, url: "https://openreview.net/forum?id=WksFWDQXY6" }
+    - { name: OpenReview (ICLR), url: "https://openreview.net/forum?id=ka2leC87HL" }
+    - { name: OpenReview (workshop), url: "https://openreview.net/forum?id=WksFWDQXY6" }
     - { name: code, url: "https://github.com/ApRL-IITKGP/direction-conditioned-policy" }
   description: >-
     Contrastive RL learns rich reachability geometry, yet standard actors ignore it by
