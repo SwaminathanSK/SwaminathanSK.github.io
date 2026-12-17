@@ -47,10 +47,8 @@
   image: /data/dcp.png
   authors: [S K Swaminathan, Damiya Gondha, Theyanesh Eswaramoorthy Rajahkrishnan, Aritra Hazra]
   venue: >-
-    <strong><em>International Conference on Learning Representations (ICLR)</em>, 2027</strong>
-    <br><span class="venue-note">Also presented at the
-    <a href="https://compositional-learning.github.io/">2nd Workshop on Compositional Learning:
-    Safety, Interpretability, and Agents</a> at ICML 2026 (Poster)</span>
+    <em>ICLR</em>, 2027
+    <br>Also presented at the 2nd Workshop on Compositional Learning, <em>ICML</em>, 2026 (Poster)
   links:
     - { name: arXiv, url: "https://arxiv.org/abs/2610.05087" }
     - { name: pdf, url: "https://arxiv.org/pdf/2610.05087" }
