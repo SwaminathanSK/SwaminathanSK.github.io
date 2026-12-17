@@ -47,7 +47,7 @@
   image: /data/dcp.png
   authors: [S K Swaminathan, Damiya Gondha, Theyanesh Eswaramoorthy Rajahkrishnan, Aritra Hazra]
   venue: >-
-    <em>arXiv preprint</em>, 2026 &nbsp;/&nbsp; <em>ICML Workshop (CompLearn)</em>, 2026
+    <em>ICLR</em>, 2027 &nbsp;/&nbsp; <em>ICML Workshop (CompLearn)</em>, 2026
     &nbsp;<span class="award">(Poster)</span>
   links:
     - { name: arXiv, url: "https://arxiv.org/abs/2610.05087" }
