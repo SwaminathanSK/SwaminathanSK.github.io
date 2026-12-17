@@ -47,7 +47,7 @@
   image: /data/dcp.png
   authors: [S K Swaminathan, Damiya Gondha, Theyanesh Eswaramoorthy Rajahkrishnan, Aritra Hazra]
   venue: >-
-    <em>ICLR</em>, 2027
+    <strong><em>International Conference on Learning Representations (ICLR)</em>, 2027</strong>
     <br>Also presented at the 2nd Workshop on Compositional Learning, <em>ICML</em>, 2026 (Poster)
   links:
     - { name: arXiv, url: "https://arxiv.org/abs/2610.05087" }
