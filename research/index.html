@@ -5,7 +5,14 @@ description: Publications and projects by Sathya (S K Swaminathan).
 ---
 <section>
   <h2>Publications</h2>
-  {% for p in site.data.publications %}
+  {% assign reviewed = site.data.publications | where: "peer_reviewed", true %}
+  {% assign preprints = site.data.publications | where_exp: "p", "p.peer_reviewed != true" %}
+  <h3 class="subhead">Peer-reviewed</h3>
+  {% for p in reviewed %}
+    {% include entry.html entry=p %}
+  {% endfor %}
+  <h3 class="subhead">Preprints</h3>
+  {% for p in preprints %}
     {% include entry.html entry=p %}
   {% endfor %}
 </section>

@@ -1,9 +1,10 @@
-# Publications, newest first. Shown on /research/.
+# Publications, in display order. Shown on /research/.
 # Fields:
 #   title, url (title link), image (thumbnail under /data/), authors (list;
 #   your own name is bolded automatically), venue (HTML allowed),
 #   links (list of {name, url}), description (HTML allowed),
-#   selected (true = also listed on the home page).
+#   selected (true = also listed on the home page),
+#   peer_reviewed (true = listed under Peer-reviewed; otherwise under Preprints).
 
 - title: "Reward-Free Adaptation of Pretrained Controllers via Goal-Conditioned Reinforcement Learning"
   url: /assets/papers/cpa/cpa-extended-abstract.pdf
@@ -44,6 +45,7 @@
 - title: "Direction-Conditioned Policies for Online Goal-Conditioned Reinforcement Learning"
   url: https://arxiv.org/abs/2610.05087
   selected: true
+  peer_reviewed: true
   image: /data/dcp.png
   authors: [S K Swaminathan, Damiya Gondha, Theyanesh Eswaramoorthy Rajahkrishnan, Aritra Hazra]
   venue: >-

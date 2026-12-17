@@ -177,6 +177,8 @@ h2 {
 .entry-text p { margin: 10px 0 0; }
 .entry-venue { color: #3d3a34; }
 .entry-text .pills { margin-top: 6px; }
+.subhead { margin: 26px 0 0; font-size: 13px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+h2 + .subhead { margin-top: 4px; }
 
 /* ---------- blog ---------- */
 .post-list { list-style: none; padding: 0; margin: 0; }
