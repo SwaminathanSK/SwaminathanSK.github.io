@@ -13,12 +13,17 @@ sitemap: false
 
 {{ home.content | strip_html | replace: "&nbsp;", " " | replace: "&rarr;", "->" | normalize_whitespace }}
 
+## News
+
+{% for n in site.data.news %}- {{ n.date }}: {{ n.text | strip_html | normalize_whitespace }}
+{% endfor %}
 ## Publications
 
 {% for p in site.data.publications %}
 ### {{ p.title }}
 - Link: {{ p.url | absolute_url }}
 - Authors: {{ p.authors | join: ", " }}
+- Status: {% if p.peer_reviewed %}Peer-reviewed, accepted{% else %}Preprint, not yet peer-reviewed{% endif %}
 - Venue: {{ p.venue | strip_html | replace: "&nbsp;", " " | normalize_whitespace }}
 {% for l in p.links %}- {{ l.name }}: {{ l.url | absolute_url }}
 {% endfor %}

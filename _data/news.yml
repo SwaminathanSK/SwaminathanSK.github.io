@@ -1,0 +1,25 @@
+# News, newest first. Shown on the home page and in llms.txt.
+# Fields: date (shown as written), text (HTML allowed).
+- date: Dec 2026
+  text: >-
+    <a href="https://openreview.net/forum?id=ka2leC87HL">Direction-Conditioned Policies (DCP)</a>
+    accepted at the International Conference on Learning Representations (ICLR) 2027.
+- date: Jul 2026
+  text: >-
+    Presented DCP as a poster at the
+    <a href="https://compositional-learning.github.io/">2nd Workshop on Compositional Learning</a>, ICML 2026.
+- date: May 2026
+  text: >-
+    Started a semester-away research project at <a href="https://marmotlab.org/">MARMoT Lab</a>, NUS,
+    with <a href="https://www.marmotlab.org/bio.html">Prof. Guillaume Sartoretti</a>.
+- date: May 2025
+  text: >-
+    1st in the prelims worldwide,
+    <a href="https://autodrive-ecosystem.github.io/competitions/roboracer-sim-racing-icra-2025/">RoboRacer Sim Racing League @ ICRA 2025</a>
+    (F1Tenth Autonomous Racing).
+- date: Dec 2024
+  text: >-
+    Solo Gold at Inter IIT Tech Meet 13.0, IIT Bombay (LMPC: Safe Multi-Robot Navigation).
+- date: Summer 2024
+  text: >-
+    Visiting research student at <a href="https://clvrlab.ai/">CLVR</a>, KAIST.

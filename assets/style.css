@@ -179,6 +179,9 @@ h2 {
 .entry-text .pills { margin-top: 6px; }
 .subhead { margin: 26px 0 0; font-size: 13px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 h2 + .subhead { margin-top: 4px; }
+.news { list-style: none; margin: 0; padding: 0; }
+.news li { display: flex; gap: 18px; padding: 4px 0; }
+.news-date { flex: 0 0 104px; white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* ---------- blog ---------- */
 .post-list { list-style: none; padding: 0; margin: 0; }
