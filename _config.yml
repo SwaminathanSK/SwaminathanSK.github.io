@@ -9,6 +9,9 @@ timezone: Asia/Singapore
 
 # GoatCounter visitor stats (https://www.goatcounter.com). Set to your site code, e.g. "sathya".
 goatcounter: "sathyamanjula"
+# Buttondown username for the "Get new posts by email" box (https://buttondown.com).
+# Leave empty to hide the box.
+buttondown: "swamisathya"
 
 markdown: kramdown
 kramdown:

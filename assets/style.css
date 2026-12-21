@@ -237,6 +237,14 @@ h2 + .subhead { margin-top: 4px; }
   color: var(--muted);
 }
 .blog-note p { margin: 2px 0; }
+.subscribe { margin: 22px 0 0; }
+.subscribe label { display: block; margin-bottom: 8px; color: var(--muted); }
+.subscribe-row { display: flex; gap: 8px; max-width: 420px; }
+.subscribe input { flex: 1; min-width: 0; padding: 8px 10px; font: inherit; border: 1px solid var(--rule); border-radius: 3px; background: #fff; color: var(--text); }
+.subscribe input:focus { outline: none; border-color: var(--accent); }
+.subscribe button { padding: 8px 16px; font: inherit; font-weight: 700; color: #fff; background: var(--accent); border: 0; border-radius: 3px; cursor: pointer; }
+.subscribe button:hover { background: var(--accent-dark); }
+.post .subscribe { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--rule); }
 
 /* ---------- footer ---------- */
 footer {

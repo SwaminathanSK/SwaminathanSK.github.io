@@ -1,0 +1,10 @@
+{% comment %} Email subscribe box (Buttondown). Shown only when `buttondown` is set in _config.yml. {% endcomment %}
+{% if site.buttondown and site.buttondown != "" %}
+<form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/{{ site.buttondown }}" method="post" target="_blank">
+  <label for="subscribe-email">Get new posts by email.</label>
+  <div class="subscribe-row">
+    <input type="email" name="email" id="subscribe-email" placeholder="you@example.com" required>
+    <button type="submit">Subscribe</button>
+  </div>
+</form>
+{% endif %}
