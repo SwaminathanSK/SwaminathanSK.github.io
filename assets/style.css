@@ -237,6 +237,14 @@ h2 + .subhead { margin-top: 4px; }
   color: var(--muted);
 }
 .blog-note p { margin: 2px 0; }
+.pixel { image-rendering: pixelated; }
+.blog-brand { display: flex; align-items: center; gap: 18px; margin-bottom: 22px; }
+.blog-brand img { width: 53px; height: 64px; flex: none; }
+.blog-brand h2 { margin: 0; }
+.blog-tagline { margin: 4px 0 0; color: var(--muted); font-style: italic; }
+.post-kicker { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 14px; font-size: 14px; font-weight: 700; letter-spacing: 0.02em; color: var(--muted); }
+.post-kicker:hover { color: var(--accent); }
+.post-kicker img { width: 20px; height: 24px; }
 .subscribe { margin: 22px 0 0; }
 .subscribe label { display: block; margin-bottom: 8px; color: var(--muted); }
 .subscribe-row { display: flex; gap: 8px; max-width: 420px; }
