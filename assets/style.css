@@ -207,7 +207,8 @@ h2 + .subhead { margin-top: 4px; }
   letter-spacing: -0.015em;
 }
 .post-meta { margin: 0 0 30px; color: var(--muted); }
-.post-body { font-size: 17px; line-height: 1.75; max-width: 700px; }
+.post-body { font-size: 17px; line-height: 1.75; }
+.post-body li + li { margin-top: 6px; }
 .post-body img, .post-body video { max-width: 100%; height: auto; }
 .post-body h2 { font-size: 24px; margin-top: 36px; }
 .post-body h3 { font-size: 19px; margin-top: 28px; }
